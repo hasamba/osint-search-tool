@@ -1728,7 +1728,6 @@ function searchGeolocation() {
         // AI-Powered Geolocation Tools
         () => window.open('https://agent.earthkit.app/', '_blank'),
         () => window.open('https://geospy.ai/', '_blank'),
-        () => window.open('https://usersearch.ai/', '_blank'),
         () => window.open('https://picarta.ai/', '_blank'),
         () => window.open('https://labs.tib.eu/geoestimation/', '_blank'),
         

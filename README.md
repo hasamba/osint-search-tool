@@ -39,7 +39,7 @@ A comprehensive web-based OSINT (Open Source Intelligence) search tool with 450+
    - **OSINT Frameworks** (40+ resources: Tools, methodologies, training, communities)
    - **Photos** (40+ tools: Analysis, enhancement, forensics, geolocation, EXIF extraction)
    - **Faces** (17+ tools: Recognition, analysis, comparison, deepfake detection, AI generation)
-   - **Geolocation** (5+ AI tools: Image location analysis, coordinate verification, mapping)
+   - **Geolocation** (4 AI tools: Image location analysis, coordinate verification, mapping)
    - **Paste Sites** (25+ platforms: Code repositories, paste bins, leak monitoring)
 
 ### 🔥 Advanced Features

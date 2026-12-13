@@ -145,7 +145,7 @@ function searchCategory() {
 12. **OSINT Frameworks** (40+)
 13. **Photos** (40+)
 14. **Faces** (17+)
-15. **Geolocation** (5+)
+15. **Geolocation** (4)
 16. **Pastes** (25+)
 
 ## Security & Ethics Guidelines
